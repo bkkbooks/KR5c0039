@@ -1,0 +1,40 @@
+canonical_identifier: bkk:krp/KR5c0039/CK-KZ/v1
+canonical_location: https://kanripo.org/bkk/KR5c0039/CK-KZ/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 太上妙始經
+  date: '2015-08-29 00:17:01.204724'
+  source:
+    repository: kanripo
+    path: KR5c0039
+  image_base_urls:
+    SJB: http://img.kanripo.org/daoist/ztdz/
+    CK-KZ: http://img.kanripo.org/daoist/dzjy/CK-KZ/
+    YP-C: http://img.kanripo.org/daoist/dzjy/JY-C/
+    HFL: http://img.kanripo.org/daoist/ztdz/
+    WYG: http://img.kanripo.org/general/skqs/wyg/
+  edition:
+    short: CK-KZ
+    label: 【重刊道藏輯要】
+entity_encoding:
+  identifier: bkk:encoding/kanripo-pua-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+assets:
+  parts:
+  - {seq: 0, filename: KR5c0039_000-CK-KZ.yaml, hash: 'sha256:db772137b65d3c5cdf8c020f7dd78574c2091e78edbf42dafca715d004d0f859'}
+  markers:
+  - {seq: 0, role: markers, filename: assets/KR5c0039_000-CK-KZ.markers.yaml, hash: 'sha256:e405ce1737d4241edef5355031fb7c39b8d2ee86096ca8cb5a27540f5b721c7e'}
+table_of_contents:
+- ref:
+    seq: 0
+    marker_id: KR5c0039_CK-KZ_01p062a
+    span:
+    - body
+    - 0
+    - 2193
+  label: juan 000
+  type: section
+  level: 1
+hash: sha256:9d03e7b933a681fe5fdea7e8bbd28d949e87b9af116554736e51c0838ae1d37d

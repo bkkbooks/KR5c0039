@@ -1,0 +1,58 @@
+canonical_identifier: bkk:krp/KR5c0039/v1
+canonical_location: https://kanripo.org/bkk/KR5c0039/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+metadata:
+  title: 太上妙始經
+  identifiers:
+    alt_id:
+    - DZ0658
+    - JY068
+  date: '2015-08-29 00:17:01.204724'
+  source:
+    repository: kanripo
+    path: KR5c0039
+  image_base_urls:
+    SJB: http://img.kanripo.org/daoist/ztdz/
+    CK-KZ: http://img.kanripo.org/daoist/dzjy/CK-KZ/
+    YP-C: http://img.kanripo.org/daoist/dzjy/JY-C/
+    HFL: http://img.kanripo.org/daoist/ztdz/
+    WYG: http://img.kanripo.org/general/skqs/wyg/
+  base_edition: HFL
+  edition:
+    short: bkk
+entity_encoding:
+  identifier: bkk:encoding/kanripo-pua-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+editions:
+- short: CK-KZ
+  label: 【重刊道藏輯要】
+- short: CK-KZ-jye
+- short: HFL
+  label: 【正統道藏・涵芬樓版】
+- short: YP-C
+  label: 【原版道藏輯要】
+- short: ZTDZ
+  label: 【正統道藏・三家本】
+- short: SJB
+assets:
+  parts:
+  - {seq: 0, filename: KR5c0039_000.yaml, hash: 'sha256:945c7380e8f5196d68384510226a10f9918b3a7471aff77c4547f27aa76ac21b'}
+  markers:
+  - {seq: 0, role: markers, filename: assets/KR5c0039_000.markers.yaml, hash: 'sha256:eaf9fc766d066b222d681ad47398ce7c0634bb836a8ffc26b69ac4910f3c9274'}
+table_of_contents:
+- ref:
+    seq: 0
+    marker_id: KR5c0039_HFL_000-001a
+    span:
+    - body
+    - 0
+    - 2208
+  label: juan 000
+  type: section
+  level: 1
+hash: sha256:9b3f0c8d7c535974f1552c39da6c8967dcec4da719fbf6506c933ce947612107
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e
